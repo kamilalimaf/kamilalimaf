@@ -5,7 +5,7 @@
 Me chamo Kamila Lima, tenho 18 anos e sou natural de Brasilia. Concluí o ensino médio no Centro Educacional Leonardo da Vinci. Atualmente, estou cursando Direito no IDP. Sou fascinada pela justiça e compartilho meu conhecimento adquirido em sala de aula e minhas experiências e projetos acadêmicos através do meu perfil no Notion "[Portifolio de Direito 1 Semestre](https://www.notion.so/invite/d52e7b5bac6bc913c634bbd49d79f3d3d4a0cfbc)", onde registro toda a minha trajetória acadêmica, e também através do Instagram, com o perfil chamado "[Dev em Dev](https://www.instagram.com/dev_em_dev/)".
 
 <p align="left">
-    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
+    <a href="https://www.notion.so/invite/d52e7b5bac6bc913c634bbd49d79f3d3d4a0cfbc">
         <img 
             alt="notion subscribers" 
             title="Visi" 
